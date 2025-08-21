@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Change Text Color</title>
+
+</head>
+<body>
+  
+  <h1 id="heading">Change My Color!</h1>
+
+  
+  <button class="red" onclick="changeColor('red')">Red</button>
+  <button class="green" onclick="changeColor('green')">Green</button>
+  <button class="blue" onclick="changeColor('blue')">Blue</button>
+  <button class="purple" onclick="changeColor('purple')">Purple</button>
+  <button class="reset" onclick="changeColor('black')">Reset</button>
+
+  <script>
+    function changeColor(color) {
+      document.getElementById("heading").style.color = color;
+    }
+  </script>
+
+</body>
+</html>

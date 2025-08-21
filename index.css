@@ -1,0 +1,25 @@
+ body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 50px;
+    }
+
+    h1 {
+      color: black;
+      font-size: 40px;
+    }
+
+    button {
+      margin: 10px;
+      padding: 10px 20px;
+      font-size: 16px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .red { background-color: red; color: white; }
+    .green { background-color: green; color: white; }
+    .blue { background-color: blue; color: white; }
+    .purple { background-color: purple; color: white; }
+    .reset { background-color: gray; color: white; }
